@@ -1,28 +1,30 @@
-<div align="center">
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-  <img src="./assets/hero-light.png" alt="Hesperwood — Clarity to decide. Capability to build." width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/hero-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="Hesperwood. Technology intelligence, AI-native execution. Clarity to decide. Capability to build." width="100%">
 </picture>
-
-<br/><br/>
-
-[![framework](https://img.shields.io/badge/framework-root_·_rewire_·_compound-C7EE79?style=flat-square&labelColor=102822)](#)
-[![for](https://img.shields.io/badge/for-investors_·_companies-A9C2AD?style=flat-square&labelColor=102822)](#)
-[![execution](https://img.shields.io/badge/execution-AI--native-F5F2E9?style=flat-square&labelColor=193D34)](#)
-[![est](https://img.shields.io/badge/est-MMXXVI-526F63?style=flat-square&labelColor=102822)](#)
-
-<br/>
+</p>
 
 We help investors and ambitious companies **understand what matters**, **change what limits** performance and **multiply what works** — with AI-native execution, not advice alone.
 
-</div>
+<sub><code>FOR&nbsp;INVESTORS&nbsp;AND&nbsp;COMPANIES</code> <code>AI&#8209;NATIVE&nbsp;EXECUTION</code> <code>EST.&nbsp;MMXXVI</code></sub>
 
 <br/>
 
-## ` 01 / the thesis `
+<sub><code>01 / THE THESIS</code></sub>
 
-### Everyone talks about AI. We see a different AI.
+## Everyone talks about AI. We see a different AI.
+
+<p>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/gap-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/gap-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/gap-dark.svg">
+  <img src="./assets/gap-light.svg" alt="What technology makes possible runs ahead. What people can put to work stays behind it, then reaches it. The space between the two lines is the gap; the point where they meet is the advantage." width="100%">
+</picture>
+</p>
 
 <table>
 <tr>
@@ -51,20 +53,27 @@ The gap between those who know what is possible and those who can actually put i
 
 <br/>
 
-## ` 02 / the hesperwood framework `
+<sub><code>02 / THE HESPERWOOD FRAMEWORK</code></sub>
 
-### Three questions. Real impact.
+## Three questions. Real impact.
 
 Root, Rewire and Compound are three ways to unlock value through technology, product and AI. Engage us where the challenge is, not necessarily at the beginning.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="42%">
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/root-on-dark.png">
-  <img src="./assets/root-on-light.png" alt="Root" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/root-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/root-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/root-dark.svg">
+  <img src="./assets/root-light.svg" alt="Root: three lines meet in one bright point and open again." width="100%">
 </picture>
+</p>
+
+</td>
+<td width="58%">
 
 <sub><code>01 / TRUTH BEFORE DECISIONS</code></sub>
 
@@ -77,12 +86,24 @@ Understand the foundations, uncover risks and identify real potential.
 <sub>Technical due diligence · product & team assessment · market validation</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+</table>
 
+<table>
+<tr>
+<td width="42%">
+
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rewire-on-dark.png">
-  <img src="./assets/rewire-on-light.png" alt="Rewire" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/rewire-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/rewire-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rewire-dark.svg">
+  <img src="./assets/rewire-light.svg" alt="Rewire: lines bend, one is cut, and what was blocked finds a new way." width="100%">
 </picture>
+</p>
+
+</td>
+<td width="58%">
 
 <sub><code>02 / RETHINK HOW THINGS WORK</code></sub>
 
@@ -95,12 +116,24 @@ Remove friction and redesign the way people, processes and technology work toget
 <sub>Operational redesign · cost & architecture optimization · AI-native workflows</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+</table>
 
+<table>
+<tr>
+<td width="42%">
+
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/compound-on-dark.png">
-  <img src="./assets/compound-on-light.png" alt="Compound" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/compound-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/compound-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/compound-dark.svg">
+  <img src="./assets/compound-light.svg" alt="Compound: one line opens into many." width="100%">
 </picture>
+</p>
+
+</td>
+<td width="58%">
 
 <sub><code>03 / BUILD ADVANTAGES THAT GROW</code></sub>
 
@@ -116,15 +149,13 @@ Turn proven approaches into reusable AI-native capabilities, products and lastin
 </tr>
 </table>
 
-<div align="center">
 <sub><b>Independent entry points. Shared operating depth.</b> Three doors, not three phases: start with any one, combine them when it creates more value.</sub>
-</div>
 
 <br/>
 
-## ` 03 / two perspectives `
+<sub><code>03 / TWO PERSPECTIVES</code></sub>
 
-### Different objectives. One operating partner.
+## Different objectives. One operating partner.
 
 <table>
 <tr>
@@ -155,42 +186,48 @@ Turn proven approaches into reusable AI-native capabilities, products and lastin
 
 <br/>
 
-## ` 04 / start where the value is `
+<sub><code>04 / WHERE TO START</code></sub>
 
-```
-01   Root      can stand alone as an investor-grade technical or product assessment.
-02   Rewire    can begin with an operating bottleneck or an AI transformation opportunity.
-03   Compound  can start with a product, a repeatable solution or a portfolio-wide capability.
-04   All three when continuity from insight to execution creates more value.
-```
+## Start where the value is.
 
-<br/>
-
-## ` 05 / brand `
-
-![Deep Pine](https://img.shields.io/badge/Deep_Pine-%23102822?style=for-the-badge&labelColor=102822&color=102822)
-![Forest](https://img.shields.io/badge/Forest-%23193D34?style=for-the-badge&labelColor=193D34&color=193D34)
-![Warm Ivory](https://img.shields.io/badge/Warm_Ivory-%23F5F2E9?style=for-the-badge&labelColor=F5F2E9&color=F5F2E9)
-![Signal Lime](https://img.shields.io/badge/Signal_Lime-%23C7EE79?style=for-the-badge&labelColor=C7EE79&color=C7EE79)
-![Soft Sage](https://img.shields.io/badge/Soft_Sage-%23A9C2AD?style=for-the-badge&labelColor=A9C2AD&color=A9C2AD)
-![Slate](https://img.shields.io/badge/Slate-%23526F63?style=for-the-badge&labelColor=526F63&color=526F63)
-
-```
-Newsreader   display · editorial      clarity to decide
-Geist        interface · body         capability to build
-Geist Mono   labels · code · signal   root / rewire / compound
-```
+<table>
+<tr><td><code>01</code></td><td><b>Root</b></td><td>can stand alone as an investor-grade technical or product assessment.</td></tr>
+<tr><td><code>02</code></td><td><b>Rewire</b></td><td>can begin with an operating bottleneck or an AI transformation opportunity.</td></tr>
+<tr><td><code>03</code></td><td><b>Compound</b></td><td>can start with a product, a repeatable solution or a portfolio-wide capability.</td></tr>
+<tr><td><code>04</code></td><td><b>All three</b></td><td>when continuity from insight to execution creates more value.</td></tr>
+</table>
 
 <br/>
 
----
+<sub><code>05 / THE BRAND</code></sub>
 
-<div align="center">
+## One line. One signal.
 
-<sub>
+<p>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/colours-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/colours-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/colours-dark.svg">
+  <img src="./assets/colours-light.svg" alt="The colours: Deep Pine #102822, Forest #193D34, Slate #526F63, Soft Sage #A9C2AD, Warm Ivory #F5F2E9, Evening Brass #D8BA82." width="100%">
+</picture>
+</p>
 
-`HESPERWOOD · MMXXVI` · *Clarity to decide. Capability to build.* · `ROOT / REWIRE / COMPOUND`
+<p>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/typefaces-dark-phone.svg">
+  <source media="(max-width: 640px)" srcset="./assets/typefaces-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typefaces-dark.svg">
+  <img src="./assets/typefaces-light.svg" alt="The typefaces: Newsreader for display and editorial, Geist for interface and body, Geist Mono for labels, code and signal." width="100%">
+</picture>
+</p>
 
-</sub>
+<br/>
 
-</div>
+<p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/close-phone.svg">
+  <img src="./assets/close.svg" alt="Hesperwood. Root, Rewire, Compound." width="100%">
+</picture>
+</p>
+
+<sub><code>HESPERWOOD · MMXXVI</code></sub>
