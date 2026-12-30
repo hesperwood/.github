@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-[![framework](https://img.shields.io/badge/framework-root_·_rewire_·_compound-E68D56?style=flat-square&labelColor=102822)](#)
+[![framework](https://img.shields.io/badge/framework-root_·_rewire_·_compound-D8BA82?style=flat-square&labelColor=102822)](#)
 [![for](https://img.shields.io/badge/for-investors_·_companies-A9C2AD?style=flat-square&labelColor=102822)](#)
 [![execution](https://img.shields.io/badge/execution-AI--native-F5F2E9?style=flat-square&labelColor=193D34)](#)
 [![est](https://img.shields.io/badge/est-MMXXVI-526F63?style=flat-square&labelColor=102822)](#)
@@ -171,7 +171,7 @@ Turn proven approaches into reusable AI-native capabilities, products and lastin
 ![Deep Pine](https://img.shields.io/badge/Deep_Pine-%23102822?style=for-the-badge&labelColor=102822&color=102822)
 ![Forest](https://img.shields.io/badge/Forest-%23193D34?style=for-the-badge&labelColor=193D34&color=193D34)
 ![Warm Ivory](https://img.shields.io/badge/Warm_Ivory-%23F5F2E9?style=for-the-badge&labelColor=F5F2E9&color=F5F2E9)
-![Evening Copper](https://img.shields.io/badge/Evening_Copper-%23E68D56?style=for-the-badge&labelColor=E68D56&color=E68D56)
+![Evening Brass](https://img.shields.io/badge/Evening_Brass-%23D8BA82?style=for-the-badge&labelColor=D8BA82&color=D8BA82)
 ![Soft Sage](https://img.shields.io/badge/Soft_Sage-%23A9C2AD?style=for-the-badge&labelColor=A9C2AD&color=A9C2AD)
 ![Slate](https://img.shields.io/badge/Slate-%23526F63?style=for-the-badge&labelColor=526F63&color=526F63)
 
